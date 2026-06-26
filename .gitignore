@@ -1,0 +1,28 @@
+# Generated image outputs
+output/
+outputs/
+result/
+results/
+处理好图片/
+融图初版/
+光影融合最终图/
+pm-render-retouch/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+~$*
+
+# Local credentials and environment
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
